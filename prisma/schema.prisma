@@ -19,6 +19,7 @@ enum Role {
 }
 
 enum Permission {
+  ALL
   MANAGE_USERS
   MANAGE_PRODUCTS
   MANAGE_ORDERS
