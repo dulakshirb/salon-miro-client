@@ -20,10 +20,8 @@ enum Role {
 
 enum Permission {
   ALL
-  MANAGE_USERS
-  MANAGE_PRODUCTS
-  MANAGE_ORDERS
-  MANAGE_SETTINGS
+  CREATE_PRODUCT
+  MANAGE_PRODUCT
 }
 
 enum Status {
